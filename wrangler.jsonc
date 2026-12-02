@@ -23,19 +23,9 @@
     {
       "binding": "DB",
       "database_name": "cloudmark",
-      "database_id": "8f839713-421d-45e3-8f81-7c593a0c4b2e",
+      "database_id": "28575613-e747-4639-8339-5b57babf63aa",
       "migrations_dir": "migrations",
     },
   ],
-  "vars": {
-    "BASE_URL": "https://cloudmark.site",
-  },
-  /**
-   * Custom domain — DNS for cloudmark.site must point at Cloudflare.
-   * workers.dev URL remains available as a fallback.
-   */
-  "routes": [
-    { "pattern": "cloudmark.site", "custom_domain": true },
-    { "pattern": "www.cloudmark.site", "custom_domain": true },
-  ],
+  "vars": {},
 }
